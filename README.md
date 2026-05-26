@@ -87,7 +87,7 @@ Business logic handling:
 
 
 
-#### ⏱️ Scheduling Layer
+### ⏱️ Scheduling Layer
 
 SQL jobs configured to:
 
@@ -99,22 +99,22 @@ SQL jobs configured to:
 
 _👉 This ensures zero manual intervention in data preparation_
 
-#### 🔗 Automation Layer (Power Automate)
-✅ **Flow Capabilities**
+### 🔗 Automation Layer (Power Automate)
+#### ✅ **Flow Capabilities**
 
 - Scheduled flows (time-based triggers across regions)
 - Dataset queries to fetch processed renewal data
 - Loop-based processing for large datasets
 - Conditional logic for handling empty or partial datasets
 
-✅ **Orchestration Logic**
+#### ✅ **Orchestration Logic**
 
 - Trigger → Query dataset → Process rows → Generate file
 - Controlled execution for multiple business lines (parallel workflows)
 - Data chunking using loop variables to handle volume constraints
 
 
-#### 📊 Output Layer (Excel + Office Scripts)
+### 📊 Output Layer (Excel + Office Scripts)
 
 
 - Automated Excel file creation
@@ -135,7 +135,7 @@ _Multi-report generation per business unit_
 
 
 
-### 🧠 Key Design Highlights
+## 🧠 Key Design Highlights
 
 
 - ✅ Dynamic Renewal Window Logic
@@ -159,7 +159,7 @@ Eliminates manual intervention from extraction → delivery
 
 
 
-### 📈 Business Impact
+## 📈 Business Impact
 
 
 - ✅ Improved Renewal Visibility
@@ -183,7 +183,7 @@ Timely availability of renewal data for underwriting teams
 
 
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 - SQL Server – Data extraction & transformation
 - T-SQL (CTEs, Joins, Stored Procedures) – Business logic implementation
@@ -199,7 +199,7 @@ Business rules generalized for demonstration purposes
 Structure preserved while ensuring confidentiality_
 
 
-### 🚀 Key Highlights
+## 🚀 Key Highlights
 
 - End-to-end automation pipeline (data → report → delivery)
 - Strong SQL + workflow orchestration integration
@@ -207,5 +207,5 @@ Structure preserved while ensuring confidentiality_
 - Focus on scalability, accuracy, and operational efficiency
 
 
-### ⭐ Why This Project Matters
+## ⭐ Why This Project Matters
 This project demonstrates the ability to design **production-grade data pipelines** that directly **support business-critical workflows**, combining **data engineering, automation, and analytics** into a single scalable solution.
